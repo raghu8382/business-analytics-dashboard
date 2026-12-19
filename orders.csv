@@ -1,0 +1,6 @@
+order_id,date,customer_id,category,revenue,cost
+1,2026-01-02,C1,Food,120,70
+2,2026-01-20,C2,Electronics,400,290
+3,2026-02-02,C1,Food,90,40
+4,2026-02-15,C3,Books,80,30
+5,2026-03-03,C2,Electronics,250,130
